@@ -1,0 +1,6 @@
+{
+  "name": "Hossam Elwardany HR Services",
+  "description": "Enterprise-grade HR Management System featuring Employee Management, Payroll, Recruitment (ATS), and Analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
